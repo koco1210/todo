@@ -1,0 +1,51 @@
+body {
+  font-family: "Jura", sans-serif;
+}
+.box {
+  width: 390px;
+  height: 814px;
+  background-image: url("photo/letter.png"); /* 背景画像 */
+  background-size: cover; /* ボックス全体に広げる */
+  background-repeat: no-repeat; /* 繰り返さない */
+  background-position: center center; /* 中央に配置 */
+  border: 1px solid; /* わかりやすいように枠 */
+  color: white; /* 文字色を白に */
+  display: flex; /* 中央寄せ用 */
+  align-items: center; /* 縦中央 */
+  justify-content: center; /* 横中央 */
+}
+.title {
+  position: absolute;
+  color: #ffffff;
+  font-family: "jura", sans-serif;
+  font-size: 30px;
+  font-style: italic;
+  font-weight: 1000;
+  top: 200px;
+}
+
+p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin: 0;
+  margin-bottom: 30px;
+  margin-top: 30px;
+}
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 20px 25px 20px;
+}
+.flex a {
+  color: darkgray;
+  text-decoration: none;
+  font-family: "Jura", sans-serif;
+  font-size: 14px;
+  transition: 0.2s;
+}
+.flex a:hover {
+  opacity: 0.3;
+}

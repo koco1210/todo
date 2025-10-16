@@ -1,0 +1,249 @@
+body {
+  font-family: "Jura", sans-serif;
+}
+.box {
+  width: 390px;
+  height: 814px;
+  background-image: url("photo/sambaipao.png"); /* 背景画像 */
+  background-size: cover; /* ボックス全体に広げる */
+  background-repeat: no-repeat; /* 繰り返さない */
+  background-position: center center; /* 中央に配置 */
+  display: flex; /* 中央寄せ用 */
+  align-items: center; /* 縦中央 */
+  justify-content: center; /* 横中央 */
+  margin: 0;
+}
+.overview {
+  color: black;
+  font-size: 16px;
+  font-family: jura;
+  font-weight: 400;
+  word-wrap: break-word;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.box2 {
+  position: relative;
+  width: 100%;
+  min-height: 162px;
+  object-fit: cover;
+  background-image: url("photo/library.png");
+  background-size: cover; /* ボックス全体に画像を拡大 */
+  background-position: center; /* 中央を基準に配置 */
+  margin-bottom: 24px;
+}
+
+.box3 {
+  position: relative; /* 左下文字配置の基準 */
+  width: 100%;
+  min-height: 162px;
+  object-fit: cover;
+  background-image: url("photo/railway.png");
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 24px;
+}
+.box4 {
+  position: relative;
+  width: 100%;
+  min-height: 162px;
+  object-fit: cover;
+  background-image: url("photo/museum.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-bottom: 24px;
+}
+.box5 {
+  position: relative;
+  width: 100%;
+  min-height: 162px;
+  object-fit: cover;
+  background-image: url("photo/margaret-river.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-bottom: 24px;
+}
+.box6 {
+  position: relative;
+  width: 100%;
+  min-height: 162px;
+  background-image: url("photo/cave.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-bottom: 24px;
+}
+.box7 {
+  position: relative;
+  width: 100%;
+  min-height: 162px;
+  background-image: url("photo/rottnest.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-bottom: 24px;
+}
+.box8 {
+  position: relative;
+  width: 100%;
+  min-height: 162px;
+  background-image: url("photo/freo.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-bottom: 24px;
+}
+
+.text0 {
+  color: #dca22f;
+  font-size: 14px;
+  font-style: oblique;
+  font-weight: 300;
+}
+.text2 {
+  position: absolute;
+  color: #ffffff;
+  font-size: 16px;
+  left: 20px;
+  bottom: 14px;
+  margin: 0;
+}
+.text21 {
+  position: absolute;
+  color: white;
+  font-size: 13px;
+  font-weight: 400;
+  right: 20px;
+  bottom: 15px;
+  margin: 0;
+}
+
+.text3 {
+  position: absolute;
+  color: #ffffff;
+  font-size: 16px;
+  right: 20px;
+  top: 15px;
+  margin: 0;
+}
+
+.text31 {
+  position: absolute;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 400;
+  right: 20px;
+  bottom: 15px;
+  margin: 0;
+}
+.text4 {
+  position: absolute;
+  color: #ffffff;
+  font-size: 16px;
+  right: 20px;
+  bottom: 15px;
+  margin: 0;
+}
+.text41 {
+  position: absolute;
+  color: white;
+  font-size: 13px;
+  font-weight: 400;
+  left: 17px;
+  bottom: 17px;
+  margin: 0;
+}
+.text5 {
+  position: absolute;
+  color: #ffffff;
+  font-size: 16px;
+  left: 15px;
+  top: 15px;
+  margin: 0;
+}
+
+.text51 {
+  position: absolute;
+  color: white;
+  font-size: 13px;
+  font-weight: 400;
+  right: 20px;
+  top: 17px;
+  margin: 0;
+}
+.text6 {
+  position: absolute;
+  color: #ffffff;
+  font-size: 16px;
+  left: 15px;
+  top: 15px;
+  margin: 0;
+}
+
+.text61 {
+  position: absolute;
+  color: white;
+  font-size: 13px;
+  font-weight: 400;
+  right: 18px;
+  top: 18px;
+  margin: 0;
+}
+.text7 {
+  position: absolute;
+  color: #ffffff;
+  font-size: 16px;
+  left: 15px;
+  top: 15px;
+  margin: 0;
+}
+.text71 {
+  position: absolute;
+  color: white;
+  font-size: 13px;
+  font-weight: 400;
+  left: 15px;
+  bottom: 18px;
+  margin: 0;
+}
+.text8 {
+  position: absolute;
+  color: #ffffff;
+  font-size: 16px;
+  left: 15px;
+  top: 15px;
+  margin: 0;
+}
+
+.text81 {
+  position: absolute;
+  color: white;
+  font-size: 13px;
+  font-weight: 400;
+  right: 18px;
+  top: 18px;
+  margin: 0;
+}
+.flex {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 20px 25px 20px;
+}
+.flex a {
+  color: darkgray;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+.flex a:hover {
+  opacity: 0.3;
+}

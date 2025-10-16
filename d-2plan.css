@@ -1,0 +1,94 @@
+.date {
+  font-family: "Days One", sans-serif;
+  position: absolute;
+  color: #405037;
+  opacity: 0.7;
+  filter: blur(2px);
+  filter: drop-shadow(50px);
+  font-size: 80px;
+  font-weight: 1000;
+  word-wrap: break-word;
+  margin: 0;
+  padding: 0;
+  top: 50px;
+  text-shadow: #405037;
+  border-radius: 30%;
+}
+.day {
+  font-family: "Days One", sans-serif;
+  position: absolute;
+  color: #343d2f;
+  opacity: 0.9;
+  filter: blur(1px);
+  font-size: 12px;
+  font-weight: 1000;
+  word-wrap: break-word;
+  right: 15px;
+  top: 80px;
+  transform: rotate(-66.785deg);
+}
+main {
+  font-family: "Jura", sans-serif;
+}
+.box {
+  width: 390px;
+  height: 814px;
+  background-image: url("photo/Rectangle\ 3nov.png"); /* 背景画像 */
+  background-size: cover; /* ボックス全体に広げる */
+  background-repeat: no-repeat; /* 繰り返さない */
+  background-position: center center; /* 中央に配置 */
+  border: 1px solid; /* わかりやすいように枠 */
+  color: white; /* 文字色を白に */
+  display: flex; /* 中央寄せ用 */
+  align-items: center; /* 縦中央 */
+  justify-content: center; /* 横中央 */
+}
+main {
+  font-family: "Jura", sans-serif;
+  margin: 0;
+}
+
+.title {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 10%;
+}
+.text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  margin-bottom: 30px;
+}
+table {
+  border-collapse: separate;
+}
+table tr td {
+  text-align: left;
+  padding: 30px;
+}
+table tr td a {
+  color: rgb(14, 14, 14);
+  text-decoration: none;
+  transition: 0.2s;
+}
+table tr td a:hover {
+  opacity: 0.3;
+}
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 20px 25px 20px;
+}
+.flex a {
+  color: darkgray;
+  text-decoration: none;
+  font-family: "Jura", sans-serif;
+  font-size: 14px;
+  transition: 0.2s;
+}
+.flex a:hover {
+  opacity: 0.3;
+}
